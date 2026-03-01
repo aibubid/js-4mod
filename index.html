@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabFocus()">
+
+    <h1>Photo Gallery</h1>
+
+    <div id="image" role="region" aria-live="polite">
+        Hover over an image below to display here.
+    </div>
+
+    <div class="flex-container">
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400" 
+             alt="Foggy forest mountains" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400" 
+             alt="Sunlight through trees" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400" 
+             alt="Lake in the mountains" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=400" 
+             alt="Wooden bridge in nature" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1426604966848-d7adac402bdb?w=400" 
+             alt="Waterfall in the canyon" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=400" 
+             alt="Green valley landscape" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()" 
+             onfocus="upDate(this)" 
+             onblur="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
